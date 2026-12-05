@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vijay Khonde
 
-### 🚀 Full-Stack Developer | Java DSA | MERN Stack
+### 🚀 Full-Stack Developer | Java DSA | MERN Stack 
 
 I enjoy turning ideas into practical software while continuously improving my **problem-solving, development, and computer science skills**.
 
