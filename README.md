@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Vijay Khonde
+# 👋 Hi, I'm Vijay Khonde.   
 
 ### 🚀 Full-Stack Developer | Java DSA | MERN Stack 
 
