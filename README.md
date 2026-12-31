@@ -35,7 +35,7 @@ Currently focused on **Data Structures & Algorithms with Java, MERN Stack Develo
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
----
+---   
 
 ## 🌐 MERN Stack
 
