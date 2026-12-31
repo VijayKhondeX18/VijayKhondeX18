@@ -6,7 +6,7 @@ I enjoy turning ideas into practical software while continuously improving my **
 
 Currently focused on **Data Structures & Algorithms with Java, MERN Stack Development, Backend Development, REST APIs, Databases, and Software Engineering fundamentals.**
 
----
+--- 
 
 ## 🧑‍💻 About Me
 
